@@ -1,10 +1,8 @@
-# Hello! 👋
-
-It's me, Benedict.
+# Hello, I'm Benedict! 👋
 
 ## About me
-🌎 Chicago is home for the moment
 💼 Making AI useful is my jam
+🌎 Chicago 
 
 ## Connect with me
 [LinkedIn](https://www.linkedin.com/in/benedictwong)
